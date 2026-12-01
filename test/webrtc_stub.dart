@@ -158,6 +158,9 @@ class MockMediaDevices implements MediaDevices {
 
 class MockRTCPeerConnection implements RTCPeerConnection {
   @override
+  Function(RTCIceCandidatePair pair)? onSelectedCandidatePairChanged;
+
+  @override
   Function(RTCSignalingState state)? onSignalingState;
 
   @override
